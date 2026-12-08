@@ -1,0 +1,16 @@
+---
+title: "ePortfolio"
+image: 
+about: 
+  template: jolla
+  links: 
+    - icon: github
+      text: GitHub
+      href: https://github.com/fmajid01
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/faizah-majid-221379297/
+    - icon: inboxes
+      text: Contact
+      href: mailto: faizah.s.majid@gmail.com
+---
