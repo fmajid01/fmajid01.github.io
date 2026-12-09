@@ -15,4 +15,38 @@ We developed *What's in My Fridge?*, a web application that generates a seven-da
 
 ![](ProjectImage.png){width="758"}
 
-Since this post doesn't specify an explicit `image`, the first image in the post will be used in the listing page of posts.
+# Project Overview
+
+The primary goal is to help users plan balanced meals while reducing unnecessary grocery purchases and food waste. Users also maintain control over their plans by swapping recipes and marking ingredients they already have. We incorporated Industrial Engineering concepts through integer and constraint programming, developing an optimization model similar to the classic diet problem in Operations Research. The model maximizes total recipe health scores while satisfying daily calorie and protein requirements and maintaining variety throughout the week.
+
+Throughout development, we applied programming concepts from our coursework by creating custom Java classes for recipes, ingredients, user preferences, and weekly meal plans. We organized this information using ArrayLists and maps and implemented the optimization model using Google OR-Tools (CP-SAT). We also gained experience connecting to web APIs using Java's HttpClient and parsing JSON responses with Jackson. The multi-page interface was developed using Vaadin and Spring Boot, with GitHub and IntelliJ's Code With Me supporting team collaboration.
+
+# Project Development Process
+
+Our group was interested in this problem because food waste and grocery costs are common challenges for students, families, and working professionals. Many people already have ingredients at home but struggle to determine what meals they can prepare without purchasing unnecessary items. We initially focused on creating a tool that would recommend meals using available ingredients and generate a shopping list containing only what was missing. As the project developed, we expanded this concept by incorporating nutritional goals and an optimization model to improve meal selection.
+
+One of our initial plans was to use a MySQL database to cache recipes, but the final application retrieves live information directly from Spoonacular. The database remained a separate prototype rather than becoming part of the final application.
+
+A major challenge was standardizing Spoonacular's ingredient data, since recipes often listed the same ingredients using different names and units of measurement. We addressed this by implementing ingredient name cleaning, unit conversions, and merging to consolidate duplicate ingredients into a single shopping list entry. We also had to account for recipe serving sizes by adjusting ingredient quantities based on the number of people being served. Another challenge involved maintaining meal variety without negatively affecting optimization results. Requiring seven unique breakfasts reduced the average health score, so we adjusted the model to allow breakfast recipes to repeat up to twice.
+
+# Key Features or Highlights
+
+The optimization model was the most significant technical accomplishment of our project and a direct application of Industrial Engineering concepts. Each potential recipe assignment was represented by a binary decision variable, indicating whether a recipe was selected for a particular meal slot. The model maximizes the total health score while enforcing daily calorie and protein limits, one recipe per meal slot, and restrictions on recipe repetition.
+
+The user interface was another major highlight because it brings together the three main stages of the application: entering preferences, generating and customizing a meal plan, and creating a shopping list. The optimizer page includes recipe photos and swap functionality, allowing users to replace meals while immediately seeing how the change affects that day's calorie total.
+
+The shopping list feature became an especially useful addition. It consolidates ingredients across all selected recipes, adjusts quantities for the desired number of servings, and accounts for ingredients users already have. Users can also copy the formatted shopping list for easy use in a document or while grocery shopping.
+
+# Application Walkthrough
+
+![The first page of the Vaadin User Interface takes in user input such as preferences, calories, protein](images/page1 (1)-02.png)
+
+![This allows the recipe to view recipes based off their own dietary needs and wants and they can filter as needed. If they run out of API searches etc there will be a message printed.](images/page1r.png)
+
+![This is the second page of the Vaadin User Interface where the meals found based off the filtered searches are optimized.](images/page2.png)
+
+![]()
+
+![This is page 3 of the Vaadin User Interface where it shows what items need to be bought still based off the optimized 7-day meal plan.](images/page3-01.png)
+
+![This list allows the user to mark ingredients they already own. There is a copy option as well to allow the list to be pasted for user convenience.](images/Page3 (1).png)
