@@ -1,7 +1,12 @@
 ---
 title: "What's In My Fridge? Meal Planning Optimizer"
 
-author: "Faizah Majid, Audrey Duncan, Claire Thompson"
+authors: 
+  - name: "Faizah Majid"
+  - name: "Audrey Duncan"
+    url:  "https://audreyduncan.github.io/posts/cm2/whats-in-my-fridge.html"
+  - name: " Claire Thompson"
+    url: "https://clairethompson15.github.io/posts/Meal%20Plan%20Optimization/mealplan.html"
 date: "2026-12-08"
 categories: [Java, Vaadin, Optimization]
 ---
