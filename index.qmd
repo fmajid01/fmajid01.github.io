@@ -1,6 +1,5 @@
 ---
 title: "ePortfolio"
-image: 
 about: 
   template: jolla
   links: 
@@ -12,5 +11,5 @@ about:
       href: https://www.linkedin.com/in/faizah-majid-221379297/
     - icon: inboxes
       text: Contact
-      href: mailto: faizah.s.majid@gmail.com
+      href: "mailto: faizah.s.majid@gmail.com"
 ---
