@@ -1,9 +1,9 @@
 {
     "id": "2546D061",
-    "path": "C:/Users/faiza/Downloads/ePortfolio/projects.qmd",
-    "project_path": "projects.qmd",
+    "path": "C:/Users/faiza/Downloads/ePortfolio/WhatsInMyFridge.qmd",
+    "project_path": "WhatsInMyFridge.qmd",
     "type": "quarto_markdown",
-    "hash": "2828074324",
+    "hash": "1305783221",
     "contents": "",
     "dirty": false,
     "created": 1796770425476.0,
@@ -19,14 +19,14 @@
         "scrollLine": "0",
         "docOutlineVisible": "1",
         "rmdVisualCollapsedChunks": "",
-        "rmdVisualModeLocation": "2:0"
+        "rmdVisualModeLocation": "60:0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796772931,
+    "lastKnownWriteTime": 1796789122,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796772931266,
+    "last_content_update": 1796789122909,
     "read_only": false,
     "read_only_alternatives": []
 }
