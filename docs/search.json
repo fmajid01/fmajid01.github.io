@@ -11,7 +11,7 @@
     "href": "posts/add-projects/index.html",
     "title": "What’s In My Fridge? Meal Planning Optimizer",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+    "text": "We developed What’s in My Fridge?, a web application that generates a seven-day meal plan based on a user’s food preferences and nutritional goals. Users select preferred cuisines, dietary restrictions, intolerances, and daily calorie and protein targets. The application retrieves live recipe data from the Spoonacular API, including ingredients, nutritional information, photos, instructions, and health scores. Using this information, the optimizer selects recipes for each meal and optional side, then generates a consolidated shopping list based on the number of people being served.\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
   },
   {
     "objectID": "posts/post-with-code/index.html",
@@ -32,6 +32,6 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Welcome To My Blog\n\n\n\n\n\n\nTristan O’Malley\n\n\nDec 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWhat’s In My Fridge? Meal Planning Optimizer\n\n\n\n\n\n\nFaizah Majid\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\nHarlow Malloc\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Welcome To My Blog\n\n\n\n\n\n\nTristan O’Malley\n\n\nDec 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWhat’s In My Fridge? Meal Planning Optimizer\n\n\n\n\n\n\nFaizah Majid, Audrey Duncan, Claire Thompson\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\nHarlow Malloc\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\nNo matching items"
   }
 ]

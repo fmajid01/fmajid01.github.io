@@ -1,5 +1,5 @@
 ---
-title: "ePortfolio"
+title: "Faizah Majid"
 about: 
   template: jolla
   links: 

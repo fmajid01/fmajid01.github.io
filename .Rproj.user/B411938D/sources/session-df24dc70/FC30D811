@@ -3,9 +3,9 @@
     "path": "C:/Users/faiza/Downloads/ePortfolio/posts/add-projects/index.qmd",
     "project_path": "posts/add-projects/index.qmd",
     "type": "quarto_markdown",
-    "hash": "0",
+    "hash": "2971547660",
     "contents": "",
-    "dirty": true,
+    "dirty": false,
     "created": 1796773716803.0,
     "source_on_save": false,
     "relative_order": 7,
@@ -18,14 +18,14 @@
         "rmdVisualCollapsedChunks": "",
         "cursorPosition": "0,0",
         "scrollLine": "0",
-        "rmdVisualModeLocation": "894:601.3333129882812"
+        "rmdVisualModeLocation": "730:0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796773939,
+    "lastKnownWriteTime": 1796788754,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796788622812,
+    "last_content_update": 1796788754831,
     "read_only": false,
     "read_only_alternatives": []
 }
