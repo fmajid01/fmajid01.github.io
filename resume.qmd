@@ -2,8 +2,10 @@
 title: "Resume"
 ---
 
-<iframe width="800" height="1000"
-src="resume.pdf">
+<iframe width="800" height="1000" src="resume.pdf">
+
+![](images/IE Resume (1).pdf){width="9000" height="1000"}
 
 </iframe>
----
+
+------------------------------------------------------------------------
